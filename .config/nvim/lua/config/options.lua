@@ -3,9 +3,11 @@
 -- Add any additional options here
 vim.opt.mouse = ""
 vim.opt.clipboard = "unnamedplus"
+vim.opt.laststatus = 2 -- have a status line per window
 vim.opt.listchars = { tab = "»·", trail = "·", nbsp = "·" }
 vim.opt.wrap = true
 vim.g.root_spec = { "cwd" }
+vim.g.snacks_animate = false
 
 vim.cmd("cnoreabbrev W w")
 vim.cmd("cnoreabbrev Q q")
